@@ -1,4 +1,4 @@
-Live URL: (paste your live URL here)
+Live URL: (https://trailnotes-gray.vercel.app/)
 
 # TrailNotes
 
